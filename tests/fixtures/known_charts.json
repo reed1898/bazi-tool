@@ -1,0 +1,85 @@
+[
+  {
+    "description": "1983-05-15 14:30 上海 男",
+    "input": {
+      "date": "1983-05-15",
+      "time": "14:30",
+      "city": "上海",
+      "gender": "male"
+    },
+    "expected": {
+      "year_stem": "癸", "year_branch": "亥",
+      "month_stem": "丁", "month_branch": "巳",
+      "day_stem": "癸", "day_branch": "卯",
+      "hour_stem": "己", "hour_branch": "未",
+      "day_master_element": "水",
+      "day_master_polarity": "阴"
+    }
+  },
+  {
+    "description": "2000-01-01 00:00 北京 女",
+    "input": {
+      "date": "2000-01-01",
+      "time": "00:00",
+      "city": "北京",
+      "gender": "female"
+    },
+    "expected": {
+      "year_stem": "己", "year_branch": "卯",
+      "month_stem": "丙", "month_branch": "子",
+      "day_stem": "戊", "day_branch": "午",
+      "hour_stem": "壬", "hour_branch": "子",
+      "day_master_element": "土",
+      "day_master_polarity": "阳"
+    }
+  },
+  {
+    "description": "1990-08-18 06:00 乌鲁木齐 男 (真太阳时跨时辰)",
+    "input": {
+      "date": "1990-08-18",
+      "time": "06:00",
+      "city": "乌鲁木齐",
+      "gender": "male"
+    },
+    "expected": {
+      "year_stem": "庚", "year_branch": "午",
+      "month_stem": "甲", "month_branch": "申",
+      "day_stem": "乙", "day_branch": "卯",
+      "hour_stem": "戊", "hour_branch": "寅",
+      "day_master_element": "木",
+      "day_master_polarity": "阴"
+    }
+  },
+  {
+    "description": "1970-02-04 12:00 广州 男 (立春边界日)",
+    "input": {
+      "date": "1970-02-04",
+      "time": "12:00",
+      "city": "广州",
+      "gender": "male"
+    },
+    "expected": {
+      "year_stem": "庚", "year_branch": "戌",
+      "month_stem": "丁", "month_branch": "丑",
+      "day_stem": "辛", "day_branch": "亥",
+      "day_master_element": "金",
+      "day_master_polarity": "阴"
+    }
+  },
+  {
+    "description": "2024-02-04 17:00 北京 女 (2024立春 16:27 后)",
+    "input": {
+      "date": "2024-02-04",
+      "time": "17:00",
+      "city": "北京",
+      "gender": "female"
+    },
+    "expected": {
+      "year_stem": "甲", "year_branch": "辰",
+      "month_stem": "丙", "month_branch": "寅",
+      "day_stem": "壬", "day_branch": "辰",
+      "day_master_element": "水",
+      "day_master_polarity": "阳"
+    }
+  }
+]
